@@ -6,7 +6,7 @@ $\tiny\color{#d96f74}{\textsf{(It's better viewed in desktop.)}}$
 <p align="center">
 $\Large\color{#7db3f5}{\textsf{Yooo! welcome welcome! ( ˙ᗜ˙ )}}$
 
-I assume you are here to get to know more about me. Here is my [strawpage](https://kitsunespage.straw.page/) about me, my guy.
+I assume you are here to get to know more about me. Here is my [strawpage]([https://kitsunespage.straw.page/](https://kitsune6.straw.page)) about me, my guy.
 
 <p align="center">
 $\Large{\textsf{( ദ്ദി ˙ᗜ˙ )}}$
